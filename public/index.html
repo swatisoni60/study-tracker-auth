@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Study Tracker</h1>
+    <p id="message" role="alert" hidden></p>
+
+    <section id="auth-view" hidden>
+      <h2>Sign in or create an account</h2>
+      <form id="auth-form">
+        <input name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+        <input name="password" type="password" placeholder="Password (8+ characters)" aria-label="Password" autocomplete="current-password" minlength="8" required>
+        <button value="login">Sign in</button>
+        <button value="register">Create account</button>
+      </form>
+    </section>
+
+    <div id="app-view" hidden>
+      <p class="account"><span id="who"></span> <button type="button" id="logout">Sign out</button></p>
+    <section>
+      <h2>Subjects</h2>
+      <form id="subject-form">
+        <input name="name" placeholder="New subject" aria-label="Subject name" maxlength="50" required>
+        <button>Add subject</button>
+      </form>
+      <ul id="subjects" class="chips"></ul>
+    </section>
+
+    <section>
+      <h2>Tasks</h2>
+      <form id="task-form">
+        <input name="title" placeholder="What do you need to do?" aria-label="Task title" maxlength="100" required>
+        <select name="subject_id" aria-label="Subject" required></select>
+        <input name="due_date" type="date" aria-label="Due date">
+        <button>Add task</button>
+      </form>
+      <ul id="tasks"></ul>
+    </section>
+    </div>
+  </main>
+  <script src="client.js"></script>
+</body>
+</html>

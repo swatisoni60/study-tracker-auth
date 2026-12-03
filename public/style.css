@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f5f7; color: #1d2330; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px; }
+section { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+h2 { margin-top: 0; font-size: 1.1rem; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+input, select, button { font: inherit; padding: 8px 10px; border: 1px solid #c8ccd4; border-radius: 6px; }
+input:not([type]) { flex: 1 1 180px; }
+button { background: #2f5bd0; border-color: #2f5bd0; color: #fff; cursor: pointer; }
+button.remove { background: none; border: 0; color: #b3261e; padding: 2px 6px; }
+ul { list-style: none; padding: 0; margin: 12px 0 0; }
+#tasks li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid #eceef2; }
+#tasks .info { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+#tasks small { display: block; color: #667085; }
+#tasks li.done .title { text-decoration: line-through; color: #667085; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { background: #eef1f8; border-radius: 999px; padding: 4px 6px 4px 12px; }
+#message { background: #fdecea; color: #8c1d18; padding: 10px 14px; border-radius: 8px; }
+.empty { color: #667085; }
+[hidden] { display: none !important; }
+.account { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; overflow-wrap: anywhere; }
+input[type=email], input[type=password] { flex: 1 1 200px; }
